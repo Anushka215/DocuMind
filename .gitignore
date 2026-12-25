@@ -1,0 +1,15 @@
+.env
+.venv/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+samples/
+.models/
+.tmp/
+build/
+
+# SQLite runtime files next to the shipped demo library
+demo_data/*-wal
+demo_data/*-shm
